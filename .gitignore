@@ -1,0 +1,6 @@
+*.exe
+*.vhd
+*.img
+*.dd
+*.o
+output_images/
